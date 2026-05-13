@@ -22,7 +22,7 @@
     "autoprefixer": "^10.4.20"
   },
   "engines": {
-    "node": ">=25.0.0",
+    "node": "24.x",
     "npm": ">=11.8.0"
   },
   "packageManager": "npm@11.8.0"
