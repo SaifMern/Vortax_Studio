@@ -1,0 +1,12 @@
+1. Extract ZIP
+2. Run:
+   npm install
+   npm run build
+
+3. Push to GitHub
+4. Deploy on Vercel
+
+Vercel Settings:
+Framework Preset: Vite
+Build Command: npm run build
+Output Directory: dist
